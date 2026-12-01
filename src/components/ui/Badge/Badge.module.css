@@ -16,3 +16,9 @@
   background-color: var(--color-secondary-subtle);
   color: var(--color-secondary-strong);
 }
+
+/* 진한 노랑 글자 (이벤트 "2월 말 추첨", Figma 455:523) */
+.gold {
+  background-color: var(--color-surface-badge);
+  color: var(--color-yellow-800);
+}

@@ -1,0 +1,79 @@
+/* 이벤트 자세히 보기 (Figma 455:514) */
+.title {
+  color: var(--color-text-primary);
+  font-size: var(--type-event-title-size);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--type-event-title-line);
+  white-space: pre-line; /* 문구의 줄바꿈(\n)대로 두 줄 */
+  word-break: keep-all;
+}
+
+.title:focus {
+  outline: none;
+}
+
+.description {
+  color: var(--color-text-secondary);
+  font-size: var(--type-body-lg-size);
+  line-height: var(--type-body-line);
+  word-break: keep-all;
+}
+
+.sectionTitle {
+  color: var(--color-text-primary);
+  font-size: var(--type-event-section-title-size);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--type-event-section-title-line);
+}
+
+/* ── 이벤트 안내 표 ── */
+.info {
+  overflow: hidden;
+  border: var(--border-width-default) solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface-raised);
+}
+
+.row + .row {
+  border-top: var(--border-width-default) solid var(--color-event-row-divider);
+}
+
+.term,
+.detail {
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line);
+  word-break: keep-all;
+}
+
+.term {
+  flex-shrink: 0;
+  width: var(--size-event-term-width);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-bold);
+}
+
+.detail {
+  color: var(--color-text-primary);
+}
+
+/* ── 꼭 읽어 주세요 ── */
+.notices {
+  padding-left: 1.25em;
+  list-style: disc;
+  color: var(--color-text-secondary);
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line);
+  word-break: keep-all;
+}
+
+.contact {
+  color: var(--color-text-secondary);
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line);
+  text-align: center;
+}
+
+.contact a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
