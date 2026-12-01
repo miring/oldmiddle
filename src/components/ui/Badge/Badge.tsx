@@ -3,8 +3,8 @@ import styles from './Badge.module.css'
 
 type BadgeProps = {
   children: ReactNode
-  /** primary: 노란 바탕 (랜딩) / secondary: 옅은 초록 바탕 (정식 홈 "45세 이상 · 서울부터") */
-  tone?: 'primary' | 'secondary'
+  /** primary: 노란 바탕 (랜딩) / secondary: 옅은 초록 바탕 (정식 홈 "45세 이상 · 서울부터") / gold: 노란 바탕 + 진한 노랑 글자 (이벤트 "2월 말 추첨") */
+  tone?: 'primary' | 'secondary' | 'gold'
   className?: string
 }
 

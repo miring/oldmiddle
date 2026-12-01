@@ -286,3 +286,32 @@ export const PREREGISTER_BENEFITS = {
   invite: { label: '혜택 02', title: '정식 오픈 때 먼저 초대', body: '하신 분부터 초대해요. 베타 기간에는 무료예요.' },
   detail: '이벤트 자세히 보기',
 } as const
+
+/**
+ * 이벤트 자세히 보기 (#/event, Figma 455:514). 혜택 배너는 PREREGISTER_BENEFITS, 버튼은 COPY.preregisterStart를 함께 씀.
+ * 동의서 ①(CONSENT_COPY.notice)의 혜택 문장, 신청 완료 화면(PREREGISTER_DONE_COPY.benefit)과 내용을 맞출 것
+ */
+export const EVENT_COPY = {
+  header: '사전 신청 이벤트',
+  badge: '2월 말 추첨',
+  title: '사전 신청하고\n커피 한 잔 받아 가세요',
+  description: '메일 확인까지 마치면 따로 응모하지 않아도 추첨에 들어가요.',
+  infoTitle: '이벤트 안내',
+  info: [
+    { term: '대상', detail: '메일 확인까지 마치고, 추첨일까지 신청을 취소하지 않은 분' },
+    { term: '응모', detail: '사전 신청하면 자동 응모 · 메일 주소 하나당 1번' },
+    { term: '경품', detail: '커피 모바일 쿠폰 1잔 · 10분' },
+    { term: '추첨', detail: '2027년 2월 말' },
+    { term: '발표', detail: '당첨되신 분께만 메일로 알려 드려요' },
+    { term: '받는 방법', detail: '메일 속 링크에서 휴대폰 번호를 입력하면 문자로 쿠폰을 보내 드려요' },
+  ],
+  noticeTitle: '꼭 읽어 주세요',
+  notices: [
+    '당첨 메일을 받고 7일 안에 번호를 입력하지 않으면 당첨이 취소되고 다시 추첨해요.',
+    '휴대폰 번호는 쿠폰을 보낸 뒤 바로 지워요. 오픈 안내나 광고에 쓰지 않아요.',
+    '추첨 전에 신청을 취소하면 응모도 함께 취소돼요.',
+    '쿠폰 종류는 사정에 따라 같은 금액의 다른 커피 쿠폰으로 바뀔 수 있어요.',
+  ],
+  /** 뒤에 site.business.email이 붙음 */
+  contactLabel: '문의',
+} as const
