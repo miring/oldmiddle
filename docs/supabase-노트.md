@@ -184,6 +184,7 @@ npx supabase secrets list
 관리자 페이지는 별도 프로젝트(siyeon-admin)이고, 데이터는 Edge Function **`admin-api`** 하나로만 봅니다.
 
 - 마이그레이션 `20261204010000_admin_page.sql`: `admin.admins`(관리자 명단), `admin.audit_log`(삭제 기록), 관리자용 함수 3개(service_role만 실행)
+- 마이그레이션 `20261205010000_admin_stats_more.sql`: 통계에 테스트 결과 유형별·신청 시간대별 인원 추가
 - `admin-api`는 ① 허용 주소 `ADMIN_ORIGINS` ② 로그인·메일 확인 ③ `admin.admins` 명단을 모두 확인합니다.
 - 메일 주소는 목록에서 앞 두 글자만 보이고, 검색은 전체 주소가 정확히 같을 때만 찾습니다(원문을 저장하지 않기 때문).
 - 삭제하면 `admin.audit_log`에 누가·언제·어떤 id를 지웠는지 남습니다(메일 주소는 남기지 않음).
