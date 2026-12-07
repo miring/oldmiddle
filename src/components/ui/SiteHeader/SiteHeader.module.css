@@ -13,7 +13,7 @@
 /* 이름 뜻풀이 '때가 되어 만난 인연' (랜딩·문항 헤더 공통). 색은 --color-brand-title 한 곳에서 */
 .tagline {
   color: var(--color-brand-title);
-  font-size: var(--type-brand-tagline-size);
+  font-size: var(--type-label-size);
   font-weight: var(--font-weight-bold);
   line-height: var(--line-height-normal);
   white-space: nowrap;
