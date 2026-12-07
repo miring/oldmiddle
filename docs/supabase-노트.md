@@ -178,3 +178,23 @@ npx supabase secrets list
 | `origin_not_allowed` | `ALLOWED_ORIGINS`와 화면 주소(포트까지) 비교 |
 | `secrets set`이 "No arguments found" | `.env` 파일 이름·위치·저장 여부, `cut -d= -f1 supabase/functions/.env`로 줄 이름 확인 |
 | 화면 띠가 "저장되지 않아요" | `.env.local` 위치(저장소 루트)와 이름, 개발 서버 다시 켜기 |
+
+## 9. 관리자 페이지 (siyeon-admin)
+
+관리자 페이지는 별도 프로젝트(siyeon-admin)이고, 데이터는 Edge Function **`admin-api`** 하나로만 봅니다.
+
+- 마이그레이션 `20261204010000_admin_page.sql`: `admin.admins`(관리자 명단), `admin.audit_log`(삭제 기록), 관리자용 함수 3개(service_role만 실행)
+- 마이그레이션 `20261205010000_admin_stats_more.sql`: 통계에 테스트 결과 유형별·신청 시간대별 인원 추가
+- `admin-api`는 ① 허용 주소 `ADMIN_ORIGINS` ② 로그인·메일 확인 ③ `admin.admins` 명단을 모두 확인합니다.
+- 메일 주소는 목록에서 앞 두 글자만 보이고, 검색은 전체 주소가 정확히 같을 때만 찾습니다(원문을 저장하지 않기 때문).
+- 삭제하면 `admin.audit_log`에 누가·언제·어떤 id를 지웠는지 남습니다(메일 주소는 남기지 않음).
+
+처음 한 번 (dev → 확인 후 prod 같은 순서):
+1. `npx supabase db push`
+2. `.env`(dev)·`.env.prod`에 `ADMIN_ORIGINS` 추가 → `npx supabase secrets set --env-file …`
+   - dev: `http://localhost:5174` / prod: 관리자 페이지 배포 주소 (끝에 `/` 없음)
+3. `npx supabase functions deploy admin-api`
+4. 대시보드 Authentication → Users → **Add user → Create new user**(Auto Confirm 켬)로 관리자 계정 만들기
+5. SQL Editor: `insert into admin.admins (email) values ('관리자메일');` (소문자)
+
+오류: `not_admin`(로그인 안 됨·명단에 없음·메일 미확인), `origin_not_allowed`(`ADMIN_ORIGINS` 확인)
