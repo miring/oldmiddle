@@ -5,10 +5,6 @@ import styles from './Brand.module.css'
 export function Brand() {
   return (
     <span className={styles.brand}>
-      <span className={styles.mark} aria-hidden="true">
-        <span className={`${styles.bar} ${styles.barTall}`} />
-        <span className={`${styles.bar} ${styles.barShort}`} />
-      </span>
       <span className={styles.wordmark}>{site.serviceName}</span>
       {site.isTentativeName && <span className={styles.tentative}>{site.tentativeLabel}</span>}
     </span>
