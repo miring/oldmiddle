@@ -1,7 +1,7 @@
 import badgeCheck from '../../assets/icons/badge-check.svg'
 import coffee from '../../assets/icons/coffee.svg'
 import lockKeyhole from '../../assets/icons/lock-keyhole.svg'
-import mail from '../../assets/icons/mail.svg'
+import letter from '../../assets/icons/letter.svg'
 
 export type ServicePrinciple = {
   id: string
@@ -27,7 +27,7 @@ export const SERVICE_PRINCIPLES: ServicePrinciple[] = [
   },
   {
     id: 'exchange-diary',
-    icon: mail,
+    icon: letter,
     title: '만나기 전, 편지 세 통',
     description: '연결된 두 분은 바로 약속하지 않고 교환일기를 세 번 주고받아요. 두 분 모두 원할 때만 만남으로 이어질 예정이에요.',
   },
