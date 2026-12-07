@@ -119,8 +119,9 @@ const MAIL_BUTTON_BG = '#f0c419' // --color-primary (= --color-yellow-500)
 const MAIL_BUTTON_TEXT = '#2c2416' // --color-text-on-accent. 노랑 위 흰 글자는 대비가 부족해 쓰지 않음
 
 // 메일 위쪽 이미지. 빌드 때 이름이 바뀌지 않도록 public/mail/에 두고 사이트 주소로 불러옴
-// (원본 src/assets/landing/hero-cafe.jpg를 가로 960px로 줄인 것, 메일에서는 가로 480으로 표시)
-const MAIL_IMAGE = { path: '/mail/hero-cafe.jpg', width: 480, height: 262 }
+// (원본 Figma '메일이미지결과' 페이지의 'mail_img 1'(785×523)을 가로 960px JPG로 내보낸 것, 메일에서는 가로 480으로 표시)
+// 예전 이미지 /mail/hero-cafe.jpg는 이미 보낸 메일이 쓰고 있어 지우지 않음
+const MAIL_IMAGE = { path: '/mail/mail-img.jpg', width: 480, height: 320 }
 
 /**
  * 간단한 메일 본문 (글자 크게). button이 있으면 큰 버튼 하나, footer는 작은 글씨 (HTML 허용)
