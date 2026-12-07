@@ -95,11 +95,17 @@
   background-color: var(--color-green-800);
 }
 
-.link {
-  color: var(--color-secondary);
-  font-size: var(--type-body-size);
-  font-weight: var(--font-weight-bold);
-  line-height: var(--type-body-line);
-  text-decoration: underline;
-  text-underline-offset: 4px;
+/* 배너 전체가 이벤트 자세히 보기 링크일 때 (랜딩) */
+.bannerLink {
+  text-decoration: none;
+  transition: filter 0.15s;
+}
+
+.bannerLink:hover {
+  filter: brightness(0.95);
+}
+
+.bannerLink:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus-ring);
+  outline-offset: var(--focus-ring-offset);
 }
