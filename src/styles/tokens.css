@@ -83,6 +83,7 @@
   --type-body-size: 16px; /* 기본 본문 (기준 16px 이상, 2026-10-30 결정) */
   --type-body-line-ratio: 1.6;
   --type-label-size: 16px;
+  --type-brand-tagline-size: 20px; /* 헤더 이름 뜻풀이 '때가 되어 만난 인연' */
   --type-meta-size: 16px; /* "준비 중" 같은 상태 문구 */
   --type-caption-size: 14px; /* "가칭" 같은 보조 문구 */
   --type-result-title-size: 32px; /* 결과 유형 이름 */
