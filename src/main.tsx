@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { Analytics } from '@vercel/analytics/react'
 import { App } from './App'
 import './styles/index.css'
 
@@ -10,5 +11,7 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />
+    {/* 방문 수 (Vercel Web Analytics). #/cancel/토큰 같은 링크가 밖으로 나가지 않게 # 와 ? 뒤는 잘라서 보냄 */}
+    <Analytics beforeSend={(e) => ({ ...e, url: e.url.split(/[?#]/)[0] })} />
   </StrictMode>,
 )
