@@ -11,7 +11,7 @@ import { EVENT_HASH, PREREGISTER_HASH, navigate, startQuiz } from '../quiz/quizR
 import styles from './HeroSection.module.css'
 
 // 나이는 위 배지("45세 이상 전용")에서 알리므로 여기서는 반복하지 않음
-const AUDIENCE = '싱글을 위한 동반자 서비스 · 준비 중'
+const AUDIENCE = '싱글을 위한 동반자 서비스'
 
 /**
  * 랜딩 첫 화면 (Figma "Service introduction" / 데스크톱 "Hero")
