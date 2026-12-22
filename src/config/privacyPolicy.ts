@@ -121,7 +121,6 @@ export const PRIVACY_POLICY = {
       title: '9. 개인정보 보호책임자',
       bullets: [
         '이름: 양미선 (대표)',
-        '연락처: 010-8370-2049',
         '이메일: help@shiyeon.co.kr',
       ],
     },
