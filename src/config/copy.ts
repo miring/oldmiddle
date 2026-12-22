@@ -97,7 +97,7 @@ export const PREREGISTER_CANCEL_COPY = {
 /** 사전 신청 완료 화면 */
 export const PREREGISTER_DONE_COPY = {
   header: '신청 완료',
-  title: '사전 신청이 끝났어요',
+  title: '사전 신청이 완료되었어요',
   /** 제목 아래 감성 문장. 화면이 열릴 때 하나를 무작위로 골라 보여 줌 */
   warmLines: [
     '오늘 낸 한 걸음이 따뜻한 인연으로 이어지길 바라요.',
@@ -282,7 +282,7 @@ export const FOOTER_LINKS = [
 export const PREREGISTER_BENEFITS = {
   badge: '사전 신청 혜택',
   // body는 굵은 '사전 신청' 뒤에 이어지는 말 (Figma 447:1218)
-  coupon: { label: '혜택 01', title: '커피 쿠폰 · 10분 추첨', body: '하시면 추첨을 통해 커피 모바일 쿠폰을 드려요.' },
+  coupon: { label: '혜택 01', title: '커피 쿠폰 · 20명 추첨', body: '하시면 추첨을 통해 커피 모바일 쿠폰을 드려요.' },
   invite: { label: '혜택 02', title: '정식 오픈 때 먼저 초대', body: '하신 분부터 초대해요. 베타 기간에는 무료예요.' },
   detail: '이벤트 자세히 보기',
 } as const
@@ -300,7 +300,7 @@ export const EVENT_COPY = {
   info: [
     { term: '대상', detail: '메일 확인까지 마치고, 추첨일까지 신청을 취소하지 않은 분' },
     { term: '응모', detail: '사전 신청하면 자동 응모 · 메일 주소 하나당 1번' },
-    { term: '경품', detail: '커피 모바일 쿠폰 1잔 · 10분' },
+    { term: '경품', detail: '커피 모바일 쿠폰 1잔 · 20명' },
     { term: '추첨', detail: '2027년 2월 말' },
     { term: '발표', detail: '당첨되신 분께만 메일로 알려 드려요' },
     { term: '받는 방법', detail: '메일 속 링크에서 휴대폰 번호를 입력하면 문자로 쿠폰을 보내 드려요' },

@@ -20,7 +20,7 @@ export type PrivacySection = {
 export const PRIVACY_POLICY = {
   title: '개인정보 처리방침',
   /** 시행일. 내용을 고치면 바꾸고, 바뀐 내용을 7일 전에 알립니다 */
-  effectiveDate: '2026년 11월 26일',
+  effectiveDate: '2026년 12월 26일',
   intro: `${site.serviceName}(이하 '시연')은 사전 신청에 꼭 필요한 정보만 받고, 받은 정보를 어떻게 쓰고 언제 지우는지 이 방침으로 알려 드려요.`,
   /** 맨 위 한눈에 보기 */
   summary: [
@@ -78,6 +78,8 @@ export const PRIVACY_POLICY = {
       rows: [
         { what: 'Supabase', why: '신청 정보 저장 (대한민국 서울 서버)', until: '위탁 계약이 끝날 때까지' },
         { what: 'Resend', why: '신청 확인·접수 완료·오픈 안내 메일 발송', until: '위탁 계약이 끝날 때까지' },
+        { what: 'Vercel Inc.', why: '웹사이트 운영(호스팅), 접속 기록·방문 통계', until: '위탁 계약이 끝날 때까지' },   // 추가
+        { what: 'Zoho Corporation', why: '문의 메일(help@shiyeon.co.kr) 받기·보내기', until: '위탁 계약이 끝날 때까지' },   // 추가
       ],
     },
     {
