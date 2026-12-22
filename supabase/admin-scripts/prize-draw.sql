@@ -18,7 +18,7 @@ alter table admin.prize_draw enable row level security;  -- 운영자(서버)만
 
 -- ② 본 추첨: 아래 params의 인원·마감 시각만 바꿔서 실행
 with params as (
-  select 10 as winners,                                 -- 당첨 인원
+  select 20 as winners,                                 -- 당첨 인원
          timestamptz '2027-02-28 00:00+09' as deadline  -- 사전 신청 마감 시각
 )
 insert into admin.prize_draw (draw_no, preregistration_id, eligible_count)
