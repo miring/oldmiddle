@@ -275,7 +275,7 @@ export const HOME_CLOSING_COPY = {
 export const FOOTER_LINKS = [
   { label: '이용약관', href: site.termsUrl },
   { label: '개인정보 처리방침', href: site.privacyUrl, strong: true },
-  { label: '문의하기', href: site.contactUrl },
+  { label: 'help@shiyeon.co.kr', href: site.contactUrl }, // 문의하기: 메일 주소를 그대로 보여 줌
 ]
 
 /** 사전 신청 혜택 카드 (랜딩 히어로·사전 신청 섹션). 동의서 ①·신청 완료 화면 혜택 카드와 같은 내용으로 맞춤 */
