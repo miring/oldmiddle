@@ -20,6 +20,7 @@ export const site = {
     registrationNumber: '551-01-04200', // 사업자등록번호
     mailOrderNumber: '', // 통신판매업 신고번호 (유료 결제 시작 전에 신고)
     address: '서울특별시 양천구 목동동로12길 50, 4층 494호(신정동)', // 사업장 주소 (비상주 사무실, 2028년 2월 무렵 계약 만료)
+    phone: '', // 연락처 (비우면 푸터에서 숨김)
     email: 'help@shiyeon.co.kr', // 이메일
   },
   /** 정식 홈 요금 섹션과 헤더 '요금' 메뉴를 보일지. 통신판매업 신고 전이라 유료 요금을 아직 내보내지 않을 때 false (금액은 copy.ts HOME_PRICING_COPY) */
