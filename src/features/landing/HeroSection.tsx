@@ -10,8 +10,9 @@ import { topicParticle } from '../../utils/korean'
 import { EVENT_HASH, PREREGISTER_HASH, navigate, startQuiz } from '../quiz/quizRoute'
 import styles from './HeroSection.module.css'
 
+
 // 나이는 위 배지("45세 이상 전용")에서 알리므로 여기서는 반복하지 않음
-const AUDIENCE = '싱글을 위한 동반자 서비스'
+const AUDIENCE = '싱글을 위한 일상 동행 서비스'
 
 /**
  * 랜딩 첫 화면 (Figma "Service introduction" / 데스크톱 "Hero")
@@ -56,7 +57,7 @@ export function HeroSection() {
           </h1>
           <p className={styles.description}>
             {site.serviceName}
-            {topicParticle(site.serviceName)} 본인인증과 혼인 상태 서약을 거친 45세 이상 싱글이{' '}
+            {topicParticle(site.serviceName)} 본인인증을 하고 싱글임을 서약한 45세 이상 분들이{' '}
             <br className="hidden md:inline" />
             가까운 곳에서 1:1로 편안하게 만날 수 있도록 준비하고 있어요.
           </p>

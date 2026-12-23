@@ -24,7 +24,7 @@ export const COMPANION_TYPES: CompanionTypeInfo[] = [
   { type: 'C', name: '깊은 대화형', summary: '서로의 생각과 인생 이야기를 나누며 가까워지는 사람', image: characterC },
   {
     type: 'D',
-    name: '든든한 생활동반자형',
+    name: '든든한 일상동행형',
     summary: '약속을 지키고 일상을 함께 꾸려가는 것에서 안정을 느끼는 사람',
     image: characterD,
   },
