@@ -23,18 +23,18 @@ export const SERVICE_PRINCIPLES: ServicePrinciple[] = [
     id: 'private-profile',
     icon: lockKeyhole,
     title: '프로필은 필요한 분에게만',
-    description: '누구나 둘러보는 공개 목록 대신, 연결된 상대에게만 프로필을 보여드릴 예정이에요.',
+    description: '누구나 둘러보는 공개 목록 대신, 추천된 두 분에게만 프로필이 보이고, 만날지는 직접 정하실 수 있어요',
   },
   {
     id: 'exchange-diary',
     icon: letter,
-    title: '만나기 전, 편지 세 통',
-    description: '연결된 두 분은 바로 약속하지 않고 교환일기를 세 번 주고받아요. 두 분 모두 원할 때만 만남으로 이어질 예정이에요.',
+    title: '만나기 전, 교환일기 세 번',
+    description: '질문에 한두 줄씩 답하며 서로를 천천히 알아가요. 두 분 모두 원할 때만 만남으로 이어질 예정이에요.',
   },
   {
     id: 'cafe-one-on-one',
     icon: coffee,
-    title: '가까운 카페에서, 일대일로',
-    description: '편지를 나눈 두 분이 낮 시간, 가까운 공개 카페에서 만날 수 있도록 시간과 장소 조율을 도울 예정이에요.',
+    title: '만남은 두 분이 편한 곳에서',
+    description: '편지를 나눈 뒤 두 분 모두 원하시면, 시간과 장소를 함께 정해 만나실 수 있어요. 첫 만남은 낮 시간, 사람이 많은 카페를 권해 드려요.',
   },
 ]

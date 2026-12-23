@@ -11,7 +11,7 @@ const RESULTS: Record<string, { name: string; value: string; tagline: string; ma
     name: '따뜻한 안식처형',
     value: '정서적 안정·배려',
     tagline: '말보다 꼼꼼한 챙김으로 사랑을 느끼는 사람',
-    match: '든든한 생활동반자형',
+    match: '든든한 일상동행형',
     tip: '챙겨주기보다 나에 대해 하나씩 이야기해 보세요. 받는 것도 관계의 일부예요.',
   },
   B: {
@@ -29,7 +29,7 @@ const RESULTS: Record<string, { name: string; value: string; tagline: string; ma
     tip: '상대를 바로 판단하기보다 두세 번은 만나 보세요. 깊은 사람은 천천히 보여요.',
   },
   D: {
-    name: '든든한 생활동반자형',
+    name: '든든한 일상동행형',
     value: '신뢰·현실적 협력',
     tagline: '약속을 지키고 일상을 함께 꾸려가는 것에서 안정을 느끼는 사람',
     match: '따뜻한 안식처형',
