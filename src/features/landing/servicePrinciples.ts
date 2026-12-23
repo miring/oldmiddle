@@ -23,7 +23,7 @@ export const SERVICE_PRINCIPLES: ServicePrinciple[] = [
     id: 'private-profile',
     icon: lockKeyhole,
     title: '프로필은 필요한 분에게만',
-    description: '누구나 둘러보는 공개 목록 대신, 추천된 두 분에게만 프로필이 보이고, 만날지는 직접 정하실 수 있어요',
+    description: '누구나 둘러보는 공개 목록 대신, 추천된 두 분에게만 프로필을 보여드리고, 만날지는 직접 정하실 수 있게 할 예정이에요.',
   },
   {
     id: 'exchange-diary',
@@ -35,6 +35,6 @@ export const SERVICE_PRINCIPLES: ServicePrinciple[] = [
     id: 'cafe-one-on-one',
     icon: coffee,
     title: '만남은 두 분이 편한 곳에서',
-    description: '편지를 나눈 뒤 두 분 모두 원하시면, 시간과 장소를 함께 정해 만나실 수 있어요. 첫 만남은 낮 시간, 사람이 많은 카페를 권해 드려요.',
+    description: '교환일기를 나눈 뒤 두 분 모두 원하시면, 시간과 장소를 함께 정해 만나실 수 있어요. 첫 만남은 낮 시간, 사람이 많은 카페를 권해 드려요.',
   },
 ]

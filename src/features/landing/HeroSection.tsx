@@ -57,7 +57,7 @@ export function HeroSection() {
           </h1>
           <p className={styles.description}>
             {site.serviceName}
-            {topicParticle(site.serviceName)} 시연(時緣)은 본인인증을 하고 싱글임을 서약한 45세 이상 분들이{' '}
+            {topicParticle(site.serviceName)} 본인인증을 하고 싱글임을 서약한 45세 이상 분들이{' '}
             <br className="hidden md:inline" />
             가까운 곳에서 1:1로 편안하게 만날 수 있도록 준비하고 있어요.
           </p>
