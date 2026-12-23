@@ -43,7 +43,7 @@ export function  CompanionTypesSection() {
       </ul>
 
       <div className="flex justify-center pt-6">
-        {/* 히어로의 '나의 인연 유형 알아보기'와 같은 곳(1번 문항 화면)으로 갑니다 */}
+        {/* 히어로의 '나의 동행 유형 알아보기'와 같은 곳(1번 문항 화면)으로 갑니다 */}
         <a href={quizHash(1)} onClick={handleStart} className={`${styles.cta} w-full max-w-(--size-cta-max-width)`}>
           3분 테스트 해보기
         </a>

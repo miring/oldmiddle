@@ -79,7 +79,7 @@ export function HeroSection() {
               </p>
             </div>
             <Button size="lg" arrow="forward" onClick={startQuiz}>
-              나의 인연 유형 알아보기
+              나의 동행 유형 알아보기
             </Button>
             <p className={styles.cardNote}>10문항 · 가입 없이 결과 확인</p>
           </div>

@@ -19,7 +19,7 @@ export function ClosingSection() {
 
         <div className="flex flex-col gap-5 md:gap-4 xl:w-90 xl:shrink-0">
           <Button size="lg" arrow="forward" onClick={startQuiz}>
-            나의 인연 유형 알아보기
+            나의 동행 유형 알아보기
           </Button>
           <p className={`${styles.body} text-center`}>
             내 결과는 <strong className={styles.accentStrong}>가입 없이 확인</strong>해요

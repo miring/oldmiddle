@@ -10,11 +10,11 @@ export type ParticipationStep = {
 
 export const PARTICIPATION_STEPS: ParticipationStep[] = [
   { id: 'answer', title: '10가지 질문에 답해요', description: '일상 속 작은 선택으로 내가 바라는 동행을 돌아봐요.' },
-  { id: 'result', title: '내 타입을 바로 확인해요', description: '가입 없이 나의 타입과 설명을 볼 수 있어요.' },
+  { id: 'result', title: '내 유형을 바로 확인해요', description: '가입 없이 나의 유형과 설명을 볼 수 있어요.' },
   {
     id: 'preregister',
     title: '사전 신청으로 이어가요',
-    description: '나와 잘 맞는 타입을 알아보고, 서비스 시작 소식을 받아요.',
+    description: '나와 잘 맞는 유형을 알아보고, 서비스 시작 소식을 받아요.',
     optionalLabel: '원하실 때만 · 선택',
   },
 ]
@@ -29,11 +29,11 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'test-only',
     question: '테스트만 해도 괜찮나요?',
-    answer: '물론이에요. 내 타입은 가입 없이 바로 확인하고, 사전 신청은 원하실 때만 하시면 돼요.',
+    answer: '물론이에요. 내 유형은 가입 없이 바로 확인하고, 사전 신청은 원하실 때만 하시면 돼요.',
   },
   {
     id: 'is-diagnosis',
-    question: '타입은 전문적인 진단인가요?',
+    question: '유형은 전문적인 진단인가요?',
     answer: '아니요. 나의 취향을 가볍게 돌아보는 테스트예요. 실제 만남을 위한 확인 절차와는 별개예요.',
   },
   {
