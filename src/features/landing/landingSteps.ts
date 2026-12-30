@@ -19,8 +19,8 @@ export const PARTICIPATION_STEPS: ParticipationStep[] = [
   },
 ]
 
-/** 사전 신청에서 받을 정보 (성별·연령대·구 단위 지역·메일 주소 4가지만, 2026-11-10 휴대폰 번호에서 바꿈) */
-export const PREREGISTRATION_FIELDS = ['성별', '연령대', '사는 지역(구 단위)', '메일 주소']
+/** 사전 신청에서 받을 정보 (성별·연령대·지역(시·군·구)·메일 주소 4가지만, 2026-11-10 휴대폰 번호에서 바꿈). \u2060은 '시·군·구' 중간에서 줄이 나뉘지 않게 하는 보이지 않는 문자 */
+export const PREREGISTRATION_FIELDS = ['성별', '연령대', '사는 지역 (시\u2060·\u2060군\u2060·\u2060구)', '메일 주소']
 
 export type FaqItem = { id: string; question: string; answer: string }
 

@@ -22,7 +22,7 @@ export function PreregistrationSection() {
       </div>
 
       <div className="flex flex-col gap-5">
-        <p className={styles.body}>사전 신청에서는 아래 네 가지 정보만 받아요.</p>
+        <p className={styles.body}>직접 입력하실 정보는 아래 네 가지예요.</p>
         <ul role="list" className="grid grid-cols-2 gap-2.5 md:gap-3">
           {PREREGISTRATION_FIELDS.map((field) => (
             <li key={field} className={`${styles.fieldChip} flex min-w-0 items-center`}>
