@@ -20,7 +20,7 @@ export type PrivacySection = {
 export const PRIVACY_POLICY = {
   title: '개인정보 처리방침',
   /** 시행일. 내용을 고치면 바꾸고, 바뀐 내용을 7일 전에 알립니다 */
-  effectiveDate: '2026년 12월 26일',
+  effectiveDate: '2026년 12월 31일',
   intro: `${site.serviceName}(이하 '시연')은 사전 신청에 꼭 필요한 정보만 받고, 받은 정보를 어떻게 쓰고 언제 지우는지 이 방침으로 알려 드려요.`,
   /** 맨 위 한눈에 보기 */
   summary: [
