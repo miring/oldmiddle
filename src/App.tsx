@@ -18,6 +18,8 @@ import { calculateResult } from './features/quiz/results'
 // 회원 앱은 더미 데이터로 만든 미리보기라 미리보기 환경에서만 불러옵니다.
 // 조건을 여기에 그대로 써야 운영 빌드에서 통째로 빠집니다 (다른 파일의 상수로는 빠지지 않음)
 const MemberApp = import.meta.env.DEV || import.meta.env.VITE_HOME_PREVIEW === 'true' ? lazy(() => import('./features/matching/MemberApp').then((m) => ({ default: m.MemberApp }))) : null
+/** 회원가입도 저장 로직이 붙기 전이라 미리보기 환경에서만 */
+const SignupPage = import.meta.env.DEV || import.meta.env.VITE_HOME_PREVIEW === 'true' ? lazy(() => import('./features/signup/SignupPage').then((m) => ({ default: m.SignupPage }))) : null
 
 export function App() {
   const route = useQuizRoute()
@@ -41,6 +43,13 @@ export function App() {
     return (
       <Suspense fallback={null}>
         <MemberApp route={route.route} />
+      </Suspense>
+    )
+  }
+  if (route.view === 'signup' && SignupPage) {
+    return (
+      <Suspense fallback={null}>
+        <SignupPage stepId={route.stepId} />
       </Suspense>
     )
   }

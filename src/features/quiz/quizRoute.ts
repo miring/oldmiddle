@@ -22,6 +22,7 @@ export type QuizRoute =
   | { view: 'confirm'; token: string }
   | { view: 'cancel'; token: string }
   | { view: 'privacy' }
+  | { view: 'signup'; stepId: string }
   | { view: 'app'; route: AppRoute }
 
 const NAVIGATE_EVENT = 'quiz:navigate'
@@ -30,8 +31,11 @@ const NAVIGATE_EVENT = 'quiz:navigate'
 export const HOME_HASH = '#/home'
 /** 테스트 공유 링크. 랜딩을 보여 줍니다 (오픈 뒤 첫 화면이 정식 홈으로 바뀌어도 테스트로 들어오도록) */
 export const TEST_HASH = '#/test'
-/** 정식 홈의 가입하기·로그인. 화면이 생기기 전까지 이동할 주소만 정해 둡니다 */
+/** 회원가입. 오픈 전에는 미리보기 환경에서만 열립니다 */
 export const SIGNUP_HASH = '#/signup'
+/** 가입 질문 화면: #/signup/<질문 id>. 확인은 review, 완료는 done */
+export const signupHash = (stepId: string) => `${SIGNUP_HASH}/${stepId}`
+/** 로그인. 화면이 생기기 전까지 이동할 주소만 정해 둡니다 */
 export const LOGIN_HASH = '#/login'
 export const RESULT_HASH = '#/result'
 export const PREREGISTER_HASH = '#/preregister'
@@ -73,6 +77,10 @@ function parse(hash: string): QuizRoute {
   // 회원 앱(#/app)은 로그인이 붙기 전까지 더미 데이터로 미리보기 환경에서만 엽니다. 운영 사이트에서는 지금처럼 랜딩
   const app = HOME_PREVIEW ? parseAppRoute(hash) : null
   if (app) return { view: 'app', route: app }
+  // 회원가입도 저장 로직이 붙기 전까지 미리보기 환경에서만
+  if (HOME_PREVIEW && (hash === SIGNUP_HASH || hash.startsWith(`${SIGNUP_HASH}/`))) {
+    return { view: 'signup', stepId: hash.slice(SIGNUP_HASH.length + 1) }
+  }
   if (hash === TEST_HASH) return { view: 'landing' }
   if (hash === RESULT_HASH) return { view: 'result' }
   if (hash === PREREGISTER_HASH) return { view: 'preregister' }

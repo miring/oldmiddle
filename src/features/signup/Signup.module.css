@@ -1,0 +1,97 @@
+/* 회원가입 (Figma 없음). 글자·상자는 사전 신청·내 정보 화면과 같은 토큰을 씁니다 */
+
+.title {
+  color: var(--color-text-calm);
+  font-size: var(--type-question-size);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--type-heading-line);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* 제목은 화면이 바뀔 때 코드로만 포커스를 받으므로 테두리를 그리지 않음 */
+.title:focus {
+  outline: none;
+}
+
+.stage,
+.count {
+  color: var(--color-secondary);
+  font-size: var(--type-body-size);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--type-body-line);
+}
+
+.note,
+.guide {
+  color: var(--color-text-secondary);
+  font-size: var(--type-body-lg-size);
+  line-height: var(--type-body-line);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.guide {
+  padding-left: var(--space-5);
+  list-style: disc;
+}
+
+.legend {
+  color: var(--color-text-primary);
+  font-size: var(--type-body-lg-size);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--type-heading-line);
+}
+
+.box {
+  border: var(--border-width-default) solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface-raised);
+}
+
+.preview {
+  border: var(--border-width-default) dashed var(--color-text-secondary);
+  border-radius: var(--radius-lg);
+}
+
+.photo {
+  height: 200px;
+  border-radius: var(--radius-lg);
+}
+
+.photoEmpty {
+  border: var(--border-width-default) dashed var(--color-secondary);
+  background-color: var(--color-secondary-subtle);
+  color: var(--color-secondary-strong);
+  font-size: var(--type-body-lg-size);
+  font-weight: var(--font-weight-bold);
+  cursor: pointer;
+}
+
+.photoEmpty:focus-within {
+  outline: var(--focus-ring-width) solid var(--color-focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+.reviewRow + .reviewRow {
+  border-top: var(--border-width-default) solid var(--color-border-subtle);
+}
+
+.answer {
+  color: var(--color-text-primary);
+  font-size: var(--type-body-lg-size);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--type-body-line);
+  white-space: pre-line;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.edit {
+  min-height: var(--size-touch-min);
+  color: var(--color-secondary);
+  font-size: var(--type-body-size);
+  font-weight: var(--font-weight-bold);
+  text-decoration: underline;
+  cursor: pointer;
+}
