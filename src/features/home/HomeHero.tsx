@@ -9,6 +9,7 @@ import { Badge } from '../../components/ui/Badge/Badge'
 import { ButtonLink } from '../../components/ui/Button/Button'
 import { IconListItem } from '../../components/ui/IconListItem/IconListItem'
 import { TextLink } from '../../components/ui/TextLink/TextLink'
+import { COPY } from '../../config/copy'
 import { SIGNUP_HASH } from '../quiz/quizRoute'
 import { HomeSection } from './HomeSection'
 import styles from './HomeHero.module.css'
@@ -32,7 +33,7 @@ export function HomeHero() {
     <HomeSection labelledBy="home-hero-title" spacing="hero">
       <div className="grid gap-5 xl:grid-cols-2 xl:items-center xl:gap-x-12 xl:gap-y-6">
         <div className="flex flex-col gap-5 xl:col-start-1 xl:row-start-1 xl:gap-6">
-          <Badge tone="secondary">45세 이상 · 서울부터</Badge>
+          <Badge tone="secondary">{COPY.audienceBadge}</Badge>
           <div className="flex flex-col gap-3">
             <h1 id="home-hero-title" className={styles.title}>
               때가 되어
@@ -40,9 +41,9 @@ export function HomeHero() {
               만난 인연
             </h1>
             <p className={styles.description}>
-              확인된 내 또래를, 한 달에 정해진 만큼,
+              {COPY.audience}.
               <br />
-              낮 카페에서 편안하게 만나요.
+              본인인증을 하고 싱글임을 서약한 분들과 1:1로 편안하게 만나요.
             </p>
           </div>
         </div>

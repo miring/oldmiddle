@@ -28,7 +28,7 @@ const STEPS: Step[] = [
       />
     ),
   },
-  { id: 'meet', title: '낮 카페에서 첫 만남', description: '시간·장소를 고르면 확정, 알림톡으로 안내해요.' },
+  { id: 'meet', title: '두 분이 편한 곳에서 첫 만남', description: '시간과 장소를 함께 정해요. 낮 시간, 사람이 많은 카페를 권해 드려요.' },
 ]
 
 const GUIDES = [
@@ -58,7 +58,7 @@ export function HomeFlow() {
         <div className="hidden xl:flex xl:items-start xl:gap-6">
           <div className="min-w-0 flex-1">
             <LetterCard
-              title="만나기 전에, 편지 세 통"
+              title="만나기 전, 교환일기 세 번"
               date="11.04"
               questions={['① 요즘 가장 좋아하는 산책길은?', '② 쉬는 날 하루는 어떻게 보내세요?', '③ 함께 가 보고 싶은 곳이 있다면?']}
             />

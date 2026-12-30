@@ -12,12 +12,12 @@ import { HomeSection } from './HomeSection'
 const FEATURES = [
   { title: '내 또래만', icon: users, body: '45세 이상만 가입해요. 비슷한 나이대끼리 추천해요.' },
   {
-    title: '확인된 분만',
+    title: '서로를 확인해요',
     icon: shield,
-    body: '본인인증과 혼인 상태 서약으로 가입하고, 사진은 한 번 더 살펴본 뒤 보여 드려요.',
+    body: '본인인증과 혼인 상태 서약을 거쳐 가입하고, 최근 사진은 한 번 더 살펴본 뒤 보여 드려요.',
   },
   { title: '한 달에 정해진 만큼', icon: calendar, body: HOME_COUNT_COPY.monthlyCard },
-  { title: '글로 먼저 알아가요', icon: mail, body: '교환일기를 세 번 주고받고, 두 분 다 원하면 낮 카페 약속이 정해져요.' },
+  { title: '글로 먼저 알아가요', icon: mail, body: '교환일기를 세 번 주고받고, 두 분 모두 원하면 시간과 장소를 함께 정해 만나요.' },
 ]
 
 /**

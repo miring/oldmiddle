@@ -9,8 +9,10 @@ export const MATCHING_COPY = {
   /** closed: 마무리된 매칭(기한 만료·'이번엔 여기까지'). 목록 맨 아래에 정해진 날 수만 남습니다 */
   sections: { diary: '교환일기 중', decide: '의향 확인', meeting: '만남 약속', closed: '마무리된 인연' },
   archiveLink: '교환일기 보관함',
-  /** 매칭 0건일 때 이 문구만 보여 줍니다 */
-  empty: '매칭 이력이 없습니다.',
+  /** 매칭 0건일 때 이 문구와 오늘의 추천 버튼만 보여 줍니다 */
+  empty: "아직 매칭된 분이 없어요. '인연이 오는 날'에 추천을 확인해 보세요.",
+  /** 매칭 0건일 때 오늘의 추천(회원 첫 화면)으로 */
+  emptyAction: '오늘의 추천 보기',
   status: {
     arrived: '편지가 도착했어요',
     myTurn: '내 답을 기다려요',
@@ -18,21 +20,27 @@ export const MATCHING_COPY = {
     opening: '내일 아침 8시에 열려요',
     decide: '마음을 정해 주세요',
     /** 내가 먼저 고르고 상대를 기다릴 때 (카드 배지·의향 확인 화면 공통) */
-    decided: '마음 확인중',
+    decided: '마음 확인 중',
     pickTime: '만날 시간을 골라 주세요',
     closed: '여기까지예요',
   },
   progress: { meeting: '약속 확정', pickTime: '약속 잡기', allLetters: '편지 3통' },
   deliveryNotice: '편지는 쓴 다음 날 아침 8시에 상대에게 도착해요. 두 분이 모두 답하면 함께 열려요.',
   allShared: '세 번의 편지를 모두 나눴어요',
+  /** 독신 확인을 받지 않은 회원이 교환일기를 처음 열 때 (기획서 8장 선택 제출). '나중에 할게요'를 누르면 다시 보이지 않음. 재촉하지 않는 말투로 */
+  singleNotice: {
+    body: "혼인관계증명서를 내시면 '독신 확인' 배지가 붙어요. 내지 않아도 이용할 수 있어요.",
+    view: '내 정보에서 보기',
+    later: '나중에 할게요',
+  },
   /**
    * 마무리된 매칭 화면의 안내와 [홈으로]. 기한 만료와 '이번엔 여기까지' 모두 같은 문구입니다 (누가 골랐는지 알리지 않음, 기획서 7장).
    * 목록에 남아 있는 동안은 closedRemoval을 이어 붙입니다. 보관함에는 넣지 않습니다
    */
   closedNotice: '이번 인연은 여기까지예요',
-  /** 로고와 같은 회원 첫 화면(MEMBER_HOME_HASH)으로 */
   /** 마무리된 매칭 화면에서 안내 뒤에 이어 붙입니다. 날짜는 '11월 5일' */
   closedRemoval: (date: string) => `이 매칭은 ${date}에 목록에서 사라져요.`,
+  /** 로고와 같은 회원 첫 화면(MEMBER_HOME_HASH)으로 */
   closedHome: '홈으로',
   metNotice: '주고받은 편지는 교환일기 보관함에 남아 있어요.',
   pickTimeNotice: "만날 시간은 '약속'에서 고를 수 있어요.",
@@ -226,7 +234,7 @@ export const MATCHING_COPY = {
       meetingLeft: (left: number, total: number) => `약속\u00a0잡기 ${left}회 (월 ${total}회)`,
       nextBilling: '다음 결제일',
       sendLink: '결제 링크 보내기',
-      sendLinkNote: '결제 링크를 문자로 받아 다른 휴대폰에서도 결제할 수 있어요.',
+      sendLinkNote: '결제 링크를 받아 다른 휴대폰에서도 결제할 수 있어요.',
       refund: '환불 규정',
       refundNote: '쓰지 않은 횟수는 날짜만큼 계산해 돌려드려요.',
       cancel: '해지하기',
