@@ -11,9 +11,6 @@ import { EVENT_HASH, PREREGISTER_HASH, navigate, startQuiz } from '../quiz/quizR
 import styles from './HeroSection.module.css'
 
 
-// 나이는 위 배지("45세 이상 전용")에서 알리므로 여기서는 반복하지 않음
-const AUDIENCE = '싱글을 위한 일상 동행 서비스'
-
 /**
  * 랜딩 첫 화면 (Figma "Service introduction" / 데스크톱 "Hero")
  * - 모바일·태블릿: 카페 사진(배지) → 글 → 인물 사진 → 카드
@@ -42,14 +39,14 @@ export function HeroSection() {
           alt=""
         />
         <div className={`${styles.fade} absolute inset-x-0 bottom-0`} aria-hidden="true" />
-        <p className={`${styles.badge} absolute top-6 left-6 px-3 py-1.5 xl:hidden`}>{AUDIENCE}</p>
+        <p className={`${styles.badge} absolute top-6 left-6 px-3 py-1.5 xl:hidden`}>{COPY.audience}</p>
       </div>
 
       {/* 글과 테스트 초대 (데스크톱에서는 감싼 상자를 풀고 왼쪽 칸 1줄·2줄에 배치) */}
       <div className="flex flex-col md:gap-10 md:px-12 md:pb-14 xl:contents">
         <div className="flex flex-col gap-3 px-6 pt-5 md:gap-5 md:p-0 xl:col-start-1 xl:row-start-1 xl:pt-20 xl:pr-16 xl:pb-10 xl:pl-24">
           <Badge>{COPY.audienceBadge}</Badge>
-          <p className={`${styles.audience} hidden xl:block`}>{AUDIENCE}</p>
+          <p className={`${styles.audience} hidden xl:block`}>{COPY.audience}</p>
           <h1 id="hero-title" className={styles.headline}>
             나와 잘 맞는 사람과
             <br />

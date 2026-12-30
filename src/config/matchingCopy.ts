@@ -234,7 +234,7 @@ export const MATCHING_COPY = {
       meetingLeft: (left: number, total: number) => `약속\u00a0잡기 ${left}회 (월 ${total}회)`,
       nextBilling: '다음 결제일',
       sendLink: '결제 링크 보내기',
-      sendLinkNote: '결제 링크를 문자로 받아 다른 휴대폰에서도 결제할 수 있어요.',
+      sendLinkNote: '결제 링크를 받아 다른 휴대폰에서도 결제할 수 있어요.',
       refund: '환불 규정',
       refundNote: '쓰지 않은 횟수는 날짜만큼 계산해 돌려드려요.',
       cancel: '해지하기',

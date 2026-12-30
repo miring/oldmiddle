@@ -12,7 +12,7 @@ export function HomePricing() {
   return (
     <HomeSection id="home-pricing" labelledBy="home-pricing-title" toneXl="raised">
       <div className="flex flex-col gap-3.5 md:gap-8">
-        <SectionHeading id="home-pricing-title" label="요금" title="가입 전에 먼저 보여 드려요" />
+        <SectionHeading id="home-pricing-title" label="요금" title="가입 전에 먼저 보여 드려요" description={HOME_PRICING_COPY.betaNote} />
         <ul role="list" className="grid gap-3.5 md:grid-cols-3 md:gap-5">
           {HOME_PRICING_COPY.plans.map((plan) => (
             <li key={plan.name}>
