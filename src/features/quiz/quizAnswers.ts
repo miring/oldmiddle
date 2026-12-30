@@ -45,6 +45,11 @@ function subscribe(listener: () => void) {
   return () => listeners.delete(listener)
 }
 
+/** 화면을 다시 그리지 않고 지금 답만 읽을 때 */
+export function getQuizAnswers(): QuizAnswers {
+  return answers
+}
+
 export function useQuizAnswers(): QuizAnswers {
   return useSyncExternalStore(subscribe, () => answers)
 }
